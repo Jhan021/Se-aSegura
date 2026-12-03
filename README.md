@@ -1,4 +1,4 @@
-# SeñaSegura — Landing Page Accesible y Responsiva (WCAG 2.2 AAA)
+# SeñaSegura — Landing Page Accesible y Responsiva (WCAG 2.2 AA)
 
 Sistema inclusivo de alertas multimodales y evacuación guiada en **Lengua de Señas Peruana (LSP)** para personas con discapacidad auditiva, adultos mayores con movilidad reducida, brigadistas y redes familiares.
 
@@ -18,5 +18,5 @@ SenaSegura-LandingPage/
 ```
 
 ## Cumplimiento Técnico y Normativo
-- **Estándares:** WCAG 2.2 Nivel AAA, ISO 7010 / ISO 3864, Norma Técnica A.120 (RM N.° 075-2023-VIVIENDA), Ley N.° 29535 y Ley N.° 29733.
+- **Estándares:** WCAG 2.2 Nivel AA, ISO 7010 / ISO 3864, Norma Técnica A.120 (RM N.° 075-2023-VIVIENDA), Ley N.° 29535 y Ley N.° 29733.
 - **Trazabilidad:** Implementación verificada de las 30 Historias de Usuario Core mediante pruebas de aceptación (PA-01 a PA-11) y evaluación SUS (83.2 / 100).
